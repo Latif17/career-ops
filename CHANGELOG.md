@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.21.0](https://github.com/Latif17/career-ops/compare/career-ops-v1.20.0...career-ops-v1.21.0) (2026-07-15)
+
+
+### Features
+
+* **pdf:** extract role from report header ([abbade7](https://github.com/Latif17/career-ops/commit/abbade751f2b39fa9e7671848bf3df862e0324af))
+* **pdf:** include role slug in PDF filename ([b316a58](https://github.com/Latif17/career-ops/commit/b316a5818574e219f804759cb5c2d309f735ad86))
+
+
+### Bug Fixes
+
+* **onboarding:** relay the manifesto note in agent-mediated updates ([0a3abed](https://github.com/Latif17/career-ops/commit/0a3abeddfa66ceb2f3e63f5f951fbbcb85481a4b))
+* **pdf:** handle company names with hyphens in role extraction ([9f3707d](https://github.com/Latif17/career-ops/commit/9f3707d6f0589cc46dfcb36f407c2569fa20a3a5))
+
 ## [1.20.0](https://github.com/santifer/career-ops/compare/career-ops-v1.19.0...career-ops-v1.20.0) (2026-07-14)
 
 
