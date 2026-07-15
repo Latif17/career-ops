@@ -295,7 +295,7 @@ try {
 
   // Extract role from report header: "# Evaluation: Company — Role"
   let roleSlug = 'role';
-  const roleMatch = reportText.match(/^#\s+Evaluation:\s+[^-]+\s+-\s+(.+?)$/m);
+  const roleMatch = reportText.match(/^#\s+Evaluation:\s+[^—]+\s+—\s+(.+?)$/m);
   if (roleMatch && roleMatch[1]) {
     roleSlug = roleMatch[1]
       .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
