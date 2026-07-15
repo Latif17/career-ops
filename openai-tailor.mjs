@@ -293,6 +293,14 @@ try {
   candidateName = candidateName
     .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
+  // Extract role from report header: "# Evaluation: Company — Role"
+  let roleSlug = 'role';
+  const roleMatch = reportText.match(/^#\s+Evaluation:\s+[^-]+\s+-\s+(.+?)$/m);
+  if (roleMatch && roleMatch[1]) {
+    roleSlug = roleMatch[1]
+      .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  }
+
   const filename = `cv-${candidateName}-${companySlug}.html`;
   const htmlPath = join(PATHS.output, filename);
 
